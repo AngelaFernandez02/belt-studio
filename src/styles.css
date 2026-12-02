@@ -1,1 +1,19 @@
-/* You can add global styles to this file, and also import other style files */
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+
+:root {
+  --cafe-oscuro: #2b1b16;
+  --cafe: #694331;
+  --conac: #a66a3f;
+  --crema: #f8f3eb;
+  --dorado: #b08d57;
+  --blanco: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--crema);
+  color: var(--cafe-oscuro);
+}
